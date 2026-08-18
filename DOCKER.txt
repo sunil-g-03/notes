@@ -1,0 +1,43 @@
+DOCKER
+------
+Docker is a platform/Environment/language to create the container
+It is a open source containerization platform -  It contains everything necessary to run and deploy an application
+You can Build once, Configure once and Run Anywhere and Anytime
+
+We are creating virtual Machines using this Docker
+
+Components of a Docker
+1. Docker Client - Is to provide command to interact with Docker, Whatever command is Given, it is executed
+2. Docker Host -  Whatever command is Given, it is executed
+3. Docker Index
+
+Image is a blueprint of container - It is just a set of Instructions
+Registries are those which hold the images - Private and Public
+
+FROM - Used to specify the base image
+
+MAINTAINER - To document author name
+
+COPY - Used to copy the contents from any location to container
+
+Add -
+
+Expose -
+
+Volume
+
+Work Directory
+
+USER - Admin
+
+RUN - Used to execute any valid Linux command in controller
+run mkdir /programs
+
+cmd["Java","-jar","./bank]
+
+Environment Variables - Exposing the variable/Path to the whole instance(Computer)
+
+Docker-compose
+
+It is an utility to manage the multiple containers
+Docker - Compose.yaml

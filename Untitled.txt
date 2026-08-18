@@ -1,0 +1,24 @@
+
+Public (No Token Required)
+
+/auth/register, /auth/token, /v3/api-docs
+
+USER Role (Customers)
+
+Item Service: GET /api/items & GET /api/items/{id} (Can view the catalog)
+
+Inventory Service: GET /api/inventory/item/{id} (Can check if something is in stock)
+
+Inventory Service: PUT /api/inventory/deduct/{itemId} (Required so the Select Service can deduct stock on their behalf)
+
+Select Service: POST /api/select (Can make purchases/selections)
+
+ADMIN Role (System Managers)
+
+Item Service: POST, PUT, DELETE /api/items (Can add, edit, or remove catalog items)
+
+Inventory Service: POST, DELETE /api/inventory (Can initialize stock for new items or delete records)
+
+Notification Service: GET, POST, PUT, DELETE /api/notifications (Full access to view and manage Kafka system alerts)
+
+Admins also inherit all USER privileges.
